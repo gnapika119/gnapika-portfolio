@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pandala Gnapika - Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+           background: url('https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+            backdrop-filter: blur(10px);
+            color: #fff;
+        }
+
+        /* Overlay gradient */
+        .overlay {
+            background: rgba(0,0,0,0.4);
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: #fff;
+            position: relative;
+            z-index: 2;
+        }
+        
+        header h1 {
+            font-size: 40px;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: auto;
+            padding-bottom: 50px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* GLASS CARD STYLE */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            padding: 25px;
+            margin: 20px 0;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+            color: #fff;
+            transition: 0.3s;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            font-weight: 600;
+            border-left: 4px solid #c084fc;
+            padding-left: 10px;
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #ffbbe6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        a:hover {
+            color: #ffd6f2;
+        }
+
+        footer {
+            text-align: center;
+            margin: 20px 0;
+            padding: 10px;
+            color: #ddd;
+            font-size: 14px;
+            z-index: 2;
+            position: relative;
+        }
+
+        /* BUTTON STYLE */
+        .btn {
+            display: inline-block;
+            padding: 10px 18px;
+            background: linear-gradient(135deg, #ff4f9a, #ff82b9);
+            color: white;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 3px 10px rgba(255, 79, 154, 0.5);
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            background: linear-gradient(135deg, #ff77b5, #ffa3d1);
+        }
+    </style>
+</head>
+
+<body>
+<div class="overlay"></div>
+
+<header>
+    <h1>✨ Pandala Gnapika ✨</h1>
+    <p>Software Engineer • Python • SQL • Web Development</p>
+</header>
+
+<div class="container">
+
+    <!-- SUMMARY -->
+    <div class="glass-card">
+        <h2>Summary</h2>
+        <p>
+            Highly motivated entry-level software engineer seeking opportunities to contribute to impactful projects.
+            Strong foundation in Python and SQL, with a growing interest in DevOps methodologies using Git and GitHub.
+        </p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="glass-card">
+        <h2>Skills</h2>
+        <ul>
+            <li><b>Frontend:</b> HTML5, CSS3</li>
+            <li><b>Backend:</b> Python, SQL</li>
+            <li><b>Version Control:</b> Git, GitHub</li>
+            <li><b>Languages:</b> English, Telugu, Hindi</li>
+        </ul>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="glass-card">
+        <h2>Projects</h2>
+
+        <h3>College Placement Cell (Jan 2023)</h3>
+        <p>Developed using HTML, CSS, JavaScript with user authentication and internship/placement posting features.</p>
+
+        <h3>AI MedAssist – Healthcare Chatbot (Aug 2024)</h3>
+        <p>Developed an AI-powered healthcare chatbot using Python, NLP, and ML for patient support and appointment scheduling.</p>
+
+        <!-- Birthday Surprise Website -->
+        <h3>💝 Birthday Surprise Website for My Sister (2026)</h3>
+        <div class="glass-card" style="margin-top:10px;">
+            <p>
+                A premium, stylish and emotional birthday surprise website designed for my sister.  
+                Includes soft gradients, floating animations, interactive surprise reveals, memory pop-ups,  
+                glowing buttons, and a beautiful UI built with HTML, CSS, and JavaScript.
+            </p>
+            <a href="https://gnapika119.github.io/birthday-surprise/" 
+   class="btn"
+   style="
+       display:inline-block;
+       padding:14px 28px;
+       background: #000000;
+       color:#ffffff;
+       border-radius:12px;
+       font-weight:600;
+       text-decoration:none;
+       font-size:18px;
+       box-shadow:0 0 12px rgba(0,0,0,0.6);
+       transition:0.3s ease;
+   "
+   onmouseover="this.style.background='#111111'; this.style.boxShadow='0 0 18px rgba(255,255,255,0.4)'; this.style.transform='scale(1.05)'"
+   onmouseout="this.style.background='#000000'; this.style.boxShadow='0 0 12px rgba(0,0,0,0.6)'; this.style.transform='scale(1)'"
+>
+    🎀 View Birthday Surprise 🎀
+</a>
+
+        </div>
+
+    </div>
+
+    <!-- INTERNSHIP -->
+    <div class="glass-card">
+        <h2>Internship</h2>
+        <p><b>Swecha – Summer of AI Internship (May 2022)</b></p>
+        <p>Worked on AI systems for cultural preservation, language learning, and agriculture-based AI development.</p>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="glass-card">
+        <h2>Education</h2>
+        <p><b>Sridevi Women’s Engineering College, Hyderabad</b></p>
+        <p>Bachelor of Engineering – Computer Science (2022–2026)</p>
+        <p>CGPA: 7.5 / 10</p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="glass-card">
+        <h2>Contact</h2>
+        <p><b>Email:</b> <a href="mailto:gnapikapandala@gmail.com">gnapikapandala@gmail.com</a></p>
+        <p><b>GitHub:</b> <a href="https://github.com/gnapika119">github.com/gnapika119</a></p>
+        <p><b>Phone:</b> +91 9160807637</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 • Designed by Pandala Gnapika 💜
+</footer>
+
+</body>
+</html>
